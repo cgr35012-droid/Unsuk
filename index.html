@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>운숙이 엄마를 찾아서</title>
+</head>
+<body style="text-align: center; margin-top: 100px;">
+
+    <h2><strong>Where is 운숙's mother?</strong></h2>
+
+    <p>
+        아이디: <input type="text" id="userId">
+    </p>
+
+    <p>
+        비밀번호: <input type="password" id="userPw">
+    </p>
+
+    <p>
+        <button onclick="checkLogin()">로그인</button>
+    </p>
+
+    <p id="errorMessage" style="color: red; font-weight: bold;"></p>
+
+    <script>
+        function checkLogin() {
+            var id = document.getElementById("userId").value;
+            var pw = document.getElementById("userPw").value;
+            var errorTag = document.getElementById("errorMessage");
+
+            var correctId = "운숙이 때문에 정보 안함";
+            var correctPw = "dnstnrdl rotoRl";
+
+            if (id === correctId && pw === correctPw) {
+                window.location.href = "운숙이 ㅅㅂ.html";
+            } else {
+                errorTag.innerText = "아이디 또는 비밀번호가 틀렸습니다. 다시 입력해주세요.";
+            }
+        }
+    </script>
+
+</body>
+</html>
